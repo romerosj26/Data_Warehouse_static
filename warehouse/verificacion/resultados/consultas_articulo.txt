@@ -1,0 +1,40 @@
+Q1. Consumo total por alcaldia (cinco mayores)
+     alcaldia      | consumo_total 
+-------------------+---------------
+ CUAUHTEMOC        |   18401765.79
+ MIGUEL HIDALGO    |   14490397.15
+ BENITO JUAREZ     |   13780118.64
+ GUSTAVO A. MADERO |   13480100.57
+ ALVARO OBREGON    |    9608545.20
+(5 rows)
+
+Q2. Consumo total por bimestre
+ anio | bimestre | consumo_total 
+------+----------+---------------
+ 2019 |        2 |   41519580.96
+ 2019 |        3 |   41174097.68
+ 2019 |        1 |  37663466.692
+(3 rows)
+
+Q3. Consumo promedio por nivel de indice de desarrollo
+ indice_des | registros | promedio_consumo_total | promedio_consumo_prom 
+------------+-----------+------------------------+-----------------------
+ ALTO       |     15495 |                2191.81 |                 96.74
+ POPULAR    |     16479 |                1823.22 |                273.70
+ BAJO       |     29164 |                1476.83 |                 47.86
+ MEDIO      |      9748 |                1362.31 |                 50.50
+(4 rows)
+
+C1. Volumen almacenado (Tabla 2 del articulo)
+ fact_consumo_agua | dim_ubicacion | dim_tiempo | dim_indice_des 
+-------------------+---------------+------------+----------------
+             70886 |          1553 |        181 |              4
+(1 row)
+
+C2. Participacion del consumo no domestico por alcaldia (seccion 6 del articulo)
+     alcaldia      | pct_no_domestico 
+-------------------+------------------
+ CUAUHTEMOC        |             32.5
+ GUSTAVO A. MADERO |             20.3
+(2 rows)
+
