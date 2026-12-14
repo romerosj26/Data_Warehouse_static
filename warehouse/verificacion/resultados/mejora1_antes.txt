@@ -1,0 +1,17 @@
+1. Tablas del registro de alertas en la base
+ existe_alerta_atipica | existe_revision_alerta 
+-----------------------+------------------------
+ f                     | f
+(1 row)
+
+2. Tablas del esquema publico
+        table_name        
+--------------------------
+ dim_indice_des
+ dim_tiempo
+ dim_ubicacion
+ dim_ubicacion_adyacencia
+ fact_clima
+ fact_consumo_agua
+(6 rows)
+
