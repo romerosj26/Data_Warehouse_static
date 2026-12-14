@@ -1,0 +1,50 @@
+1. Dimension de tipo de consumo en la base
+ existe_dim_tipo_consumo | existe_fact_consumo_tipo 
+-------------------------+--------------------------
+ t                       | t
+(1 row)
+
+ id_tipo_consumo |  categoria   
+-----------------+--------------
+               1 | DOMESTICO
+               2 | NO_DOMESTICO
+               3 | MIXTO
+(3 rows)
+
+2. Filas del hecho original y del hecho por tipo (tres por cada fila original)
+ filas_fact_consumo_agua | filas_fact_consumo_tipo 
+-------------------------+-------------------------
+                   70886 |                  212658
+(1 row)
+
+3. Consumo por tipo de uso en Cuauhtemoc y Miguel Hidalgo
+    alcaldia    |  categoria   | consumo_total | porcentaje_alcaldia 
+----------------+--------------+---------------+---------------------
+ CUAUHTEMOC     | DOMESTICO    |  10207690.559 |               55.47
+ CUAUHTEMOC     | MIXTO        |    2214262.43 |               12.03
+ CUAUHTEMOC     | NO_DOMESTICO |   5979812.391 |               32.50
+ MIGUEL HIDALGO | DOMESTICO    |   8640462.959 |               59.63
+ MIGUEL HIDALGO | MIXTO        |    1162625.38 |                8.02
+ MIGUEL HIDALGO | NO_DOMESTICO |    4687309.46 |               32.35
+(6 rows)
+
+4. La suma por tipo frente al consumo_total original
+ suma_consumo_total |  suma_por_tipo  
+--------------------+-----------------
+      120357145.332 | 120357145.54304
+(1 row)
+
+5. Vista por alcaldia, bimestre y tipo (primeras filas)
+    alcaldia    | bimestre |  categoria   | consumo_total | porcentaje_alcaldia 
+----------------+----------+--------------+---------------+---------------------
+ ALVARO OBREGON |        1 | DOMESTICO    |    2008941.87 |               68.62
+ ALVARO OBREGON |        1 | MIXTO        |     166237.68 |                5.68
+ ALVARO OBREGON |        1 | NO_DOMESTICO |     752283.99 |               25.70
+ ALVARO OBREGON |        2 | DOMESTICO    |    2322963.20 |               68.68
+ ALVARO OBREGON |        2 | MIXTO        |     181292.21 |                5.36
+ ALVARO OBREGON |        2 | NO_DOMESTICO |     878255.54 |               25.96
+ ALVARO OBREGON |        3 | DOMESTICO    |    2258256.34 |               68.46
+ ALVARO OBREGON |        3 | MIXTO        |     177946.99 |                5.39
+ ALVARO OBREGON |        3 | NO_DOMESTICO |     862367.13 |               26.14
+(9 rows)
+

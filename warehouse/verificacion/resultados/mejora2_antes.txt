@@ -1,0 +1,16 @@
+1. Dimension de tipo de consumo en la base
+ existe_dim_tipo_consumo | existe_fact_consumo_tipo 
+-------------------------+--------------------------
+ f                       | f
+(1 row)
+
+2. Consumo por alcaldia sin desglose por tipo de uso
+     alcaldia      | consumo_total 
+-------------------+---------------
+ CUAUHTEMOC        |   18401765.79
+ MIGUEL HIDALGO    |   14490397.15
+ BENITO JUAREZ     |   13780118.64
+ GUSTAVO A. MADERO |   13480100.57
+ ALVARO OBREGON    |    9608545.20
+(5 rows)
+
