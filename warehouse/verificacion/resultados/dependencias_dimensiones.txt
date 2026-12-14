@@ -1,0 +1,30 @@
+D1. colonia determina alcaldia: nombres de colonia presentes en mas de una alcaldia
+ violaciones 
+-------------
+          54
+(1 row)
+
+D2. mes determina bimestre: meses con mas de un bimestre
+ violaciones 
+-------------
+           0
+(1 row)
+
+D3. fecha determina anio, mes, dia y bimestre: fechas con mas de una combinacion
+ violaciones 
+-------------
+           0
+(1 row)
+
+D4. (alcaldia, colonia) como clave candidata: pares repetidos
+ pares_repetidos 
+-----------------
+               0
+(1 row)
+
+D5. indice_des como clave candidata: valores repetidos y niveles
+ valores_repetidos | niveles 
+-------------------+---------
+                 0 |       4
+(1 row)
+
